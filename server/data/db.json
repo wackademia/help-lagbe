@@ -1,0 +1,25 @@
+{
+  "categories": [
+    { "id": "1", "name": "Home Services", "description": "AC, Electric, Plumbing" },
+    { "id": "2", "name": "Tutors (School)", "description": "Class 1-10, HSC, Bangla & English" },
+    { "id": "3", "name": "Errands", "description": "Grocery, Delivery, Bill Pay" },
+    { "id": "4", "name": "Shifting/Moving", "description": "Truck, Packers" }
+  ],
+  "services": [
+    { "id": "hs1", "category": "Home Services", "title": "AC Servicing", "price": "৳1200" },
+    { "id": "hs2", "category": "Home Services", "title": "Electrician (Hourly)", "price": "৳500" },
+    { "id": "hs3", "category": "Home Services", "title": "Plumbing Fix", "price": "৳700" },
+
+    { "id": "t1", "category": "Tutors (School)", "title": "Class 5 All Subjects", "price": "৳3000/mo" },
+    { "id": "t2", "category": "Tutors (School)", "title": "SSC English & Math", "price": "৳3500/mo" },
+    { "id": "t3", "category": "Tutors (School)", "title": "HSC Physics/Chemistry", "price": "৳5000/mo" },
+
+    { "id": "e1", "category": "Errands", "title": "Grocery Delivery", "price": "৳200" },
+    { "id": "e2", "category": "Errands", "title": "Document Drop", "price": "৳250" },
+
+    { "id": "s1", "category": "Shifting/Moving", "title": "Small Truck (Dhaka)", "price": "৳2000" },
+    { "id": "s2", "category": "Shifting/Moving", "title": "Full House Move", "price": "৳6500" }
+  ],
+  "tasks": []
+}
+
